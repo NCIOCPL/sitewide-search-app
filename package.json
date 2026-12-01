@@ -71,7 +71,12 @@
 		"lint:cypress": "eslint cypress/e2e --ext .js,.jsx",
 		"lint:fix": "npm run lint:src:fix && npm run lint:cypress:fix",
 		"lint:src:fix": "eslint src --ext .js,.jsx --fix",
-		"lint:cypress:fix": "eslint cypress/e2e --ext .js,.jsx --fix"
+		"lint:cypress:fix": "eslint cypress/e2e --ext .js,.jsx --fix",
+		"backstop:install": "node scripts/backstop-install.js",
+		"backstop:reference": "node scripts/backstop.js reference",
+		"backstop:test": "node scripts/backstop.js test",
+		"backstop:approve": "backstop approve --config=backstop.config.js",
+		"backstop:report": "backstop openReport --config=backstop.config.js"
 	},
 	"browserslist": {
 		"production": [
@@ -107,6 +112,7 @@
 		"babel-plugin-istanbul": "^7.0.0",
 		"babel-plugin-named-asset-import": "^0.3.6",
 		"babel-preset-react-app": "^10.1.0",
+		"backstopjs": "6.3.25",
 		"buffer": "^6.0.3",
 		"case-sensitive-paths-webpack-plugin": "2.3.0",
 		"css-loader": "^6.10.0",
@@ -163,5 +169,10 @@
 		"cypress@13.17.0": true,
 		"puppeteer@24.43.1": true,
 		"fsevents@2.3.3": true
+	},
+	"overrides": {
+		"backstopjs": {
+			"puppeteer": "24.43.1"
+		}
 	}
 }

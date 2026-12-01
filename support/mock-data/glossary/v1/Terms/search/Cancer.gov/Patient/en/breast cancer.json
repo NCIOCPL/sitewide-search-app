@@ -1,0 +1,26 @@
+{
+	"meta": {
+		"totalResults": 1,
+		"from": 0
+	},
+	"results": [
+		{
+			"termId": 0,
+			"language": "en",
+			"dictionary": "Cancer.gov",
+			"audience": "Patient",
+			"termName": "breast cancer",
+			"firstLetter": null,
+			"prettyUrlName": "breast-cancer",
+			"pronunciation": null,
+			"definition": {
+				"html": "Mock definition of breast cancer for visual regression testing. This is synthetic fixture text, not an official NCI definition.",
+				"text": "Mock definition of breast cancer for visual regression testing. This is synthetic fixture text, not an official NCI definition."
+			},
+			"otherLanguages": [],
+			"relatedResources": [],
+			"media": []
+		}
+	],
+	"links": null
+}
