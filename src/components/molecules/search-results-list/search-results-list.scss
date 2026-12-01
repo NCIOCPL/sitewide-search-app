@@ -145,8 +145,13 @@
 
 .sws-results__viewby {
 	@include u-display(flex);
-	@include u-text('no-wrap');
+	// Let the translated label wrap rather than clip beside the fixed-width select.
+	white-space: normal;
 	align-items: baseline;
+
+	> .pager__select {
+		flex-shrink: 0;
+	}
 
 	@media(min-width: 641px) {
 		@include u-margin-top(20px); 

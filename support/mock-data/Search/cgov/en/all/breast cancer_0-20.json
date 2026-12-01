@@ -1,11 +1,125 @@
 {
-  "results": [
-    {
-      "title": "Mock result",
-      "url": "https://www.cancer.gov/mock",
-      "contentType": "cgvArticle",
-      "description": "Mock description"
-    }
-  ],
-  "totalResults": 20180
+	"results": [
+		{
+			"title": "Mock result",
+			"url": "https://www.cancer.gov/mock",
+			"contentType": "cgvArticle",
+			"description": "Mock description"
+		},
+		{
+			"title": "Breast cancer — mock result 2",
+			"url": "https://www.cancer.gov/mock/en/breast-cancer/2",
+			"contentType": "cgvArticle",
+			"description": "Synthetic search result for visual regression testing (2)."
+		},
+		{
+			"title": "Breast cancer — mock result 3",
+			"url": "https://www.cancer.gov/mock/en/breast-cancer/3",
+			"contentType": "cgvArticle",
+			"description": "Synthetic search result for visual regression testing (3)."
+		},
+		{
+			"title": "Breast cancer — mock result 4",
+			"url": "https://www.cancer.gov/mock/en/breast-cancer/4",
+			"contentType": "cgvArticle",
+			"description": "Synthetic search result for visual regression testing (4)."
+		},
+		{
+			"title": "Breast cancer — mock result 5",
+			"url": "https://www.cancer.gov/mock/en/breast-cancer/5",
+			"contentType": "cgvArticle",
+			"description": "Synthetic search result for visual regression testing (5)."
+		},
+		{
+			"title": "Breast cancer — mock result 6",
+			"url": "https://www.cancer.gov/mock/en/breast-cancer/6",
+			"contentType": "cgvArticle",
+			"description": "Synthetic search result for visual regression testing (6)."
+		},
+		{
+			"title": "Breast cancer — mock result 7",
+			"url": "https://www.cancer.gov/mock/en/breast-cancer/7",
+			"contentType": "cgvArticle",
+			"description": "Synthetic search result for visual regression testing (7)."
+		},
+		{
+			"title": "Breast cancer — mock result 8",
+			"url": "https://www.cancer.gov/mock/en/breast-cancer/8",
+			"contentType": "cgvArticle",
+			"description": "Synthetic search result for visual regression testing (8)."
+		},
+		{
+			"title": "Breast cancer — mock result 9",
+			"url": "https://www.cancer.gov/mock/en/breast-cancer/9",
+			"contentType": "cgvArticle",
+			"description": "Synthetic search result for visual regression testing (9)."
+		},
+		{
+			"title": "Breast cancer — mock result 10",
+			"url": "https://www.cancer.gov/mock/en/breast-cancer/10",
+			"contentType": "cgvArticle",
+			"description": "Synthetic search result for visual regression testing (10)."
+		},
+		{
+			"title": "Breast cancer — mock result 11",
+			"url": "https://www.cancer.gov/mock/en/breast-cancer/11",
+			"contentType": "cgvArticle",
+			"description": "Synthetic search result for visual regression testing (11)."
+		},
+		{
+			"title": "Breast cancer — mock result 12",
+			"url": "https://www.cancer.gov/mock/en/breast-cancer/12",
+			"contentType": "cgvArticle",
+			"description": "Synthetic search result for visual regression testing (12)."
+		},
+		{
+			"title": "Breast cancer — mock result 13",
+			"url": "https://www.cancer.gov/mock/en/breast-cancer/13",
+			"contentType": "cgvArticle",
+			"description": "Synthetic search result for visual regression testing (13)."
+		},
+		{
+			"title": "Breast cancer — mock result 14",
+			"url": "https://www.cancer.gov/mock/en/breast-cancer/14",
+			"contentType": "cgvArticle",
+			"description": "Synthetic search result for visual regression testing (14)."
+		},
+		{
+			"title": "Breast cancer — mock result 15",
+			"url": "https://www.cancer.gov/mock/en/breast-cancer/15",
+			"contentType": "cgvArticle",
+			"description": "Synthetic search result for visual regression testing (15)."
+		},
+		{
+			"title": "Breast cancer — mock result 16",
+			"url": "https://www.cancer.gov/mock/en/breast-cancer/16",
+			"contentType": "cgvArticle",
+			"description": "Synthetic search result for visual regression testing (16)."
+		},
+		{
+			"title": "Breast cancer — mock result 17",
+			"url": "https://www.cancer.gov/mock/en/breast-cancer/17",
+			"contentType": "cgvArticle",
+			"description": "Synthetic search result for visual regression testing (17)."
+		},
+		{
+			"title": "Breast cancer — mock result 18",
+			"url": "https://www.cancer.gov/mock/en/breast-cancer/18",
+			"contentType": "cgvArticle",
+			"description": "Synthetic search result for visual regression testing (18)."
+		},
+		{
+			"title": "Breast cancer — mock result 19",
+			"url": "https://www.cancer.gov/mock/en/breast-cancer/19",
+			"contentType": "cgvArticle",
+			"description": "Synthetic search result for visual regression testing (19)."
+		},
+		{
+			"title": "Breast cancer — mock result 20",
+			"url": "https://www.cancer.gov/mock/en/breast-cancer/20",
+			"contentType": "cgvArticle",
+			"description": "Synthetic search result for visual regression testing (20)."
+		}
+	],
+	"totalResults": 20180
 }
