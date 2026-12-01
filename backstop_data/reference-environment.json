@@ -1,0 +1,23 @@
+{
+	"generatedOn": "2026-12-02",
+	"os": "macOS 26.7.3 (25G342)",
+	"kernel": "Darwin 25.6.0",
+	"architecture": "arm64",
+	"node": "26.7.0",
+	"backstopjs": "6.3.25",
+	"playwright": "1.65.1",
+	"chromium": "159.0.8154.6",
+	"playwrightChromiumRevision": "1255",
+	"browserMode": "Playwright Chromium headless shell, native macOS ARM64",
+	"scenarios": 54,
+	"screenshots": 156,
+	"fonts": "Google Fonts: Open Sans and Poppins, loaded and checked before capture",
+	"regenerationCommands": ["nvm use", "npm ci", "npm run backstop:install", "npm run backstop:reference", "npm run backstop:test", "npm run backstop:report", "npm run backstop:test"],
+	"portNote": "Generated with testBaseUrl=http://localhost:3005 to avoid an existing preview on 3000. The default is http://localhost:3000.",
+	"platformNote": "Native macOS and Linux references are not assumed interchangeable. Review a new baseline for a different OS, architecture, browser, or font revision.",
+	"fontStylesheet": {
+		"fixture": "backstop_data/fixtures/google-fonts.css",
+		"sha256": "6afb009db1361ce3b058d362da2175e23fbbe63c816331252ed3ec2b36e74950",
+		"note": "Pinned Google CSS response; WOFF2 binaries still load from fonts.gstatic.com."
+	}
+}
