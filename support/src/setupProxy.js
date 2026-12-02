@@ -14,6 +14,17 @@ const readFileAsync = util.promisify(fs.readFile);
  */
 const readDirAsync = util.promisify(fs.readdir);
 
+/** Local Sitewide Search autosuggest fixtures; unknown terms fail explicitly. */
+const getAutosuggestResults = async (req, res) => {
+	const { collection, language, term } = req.params;
+	const keyword = term.toLowerCase();
+	if (!['cgov', 'doc'].includes(collection) || !['en', 'es'].includes(language) || !['bre', 'xyz'].includes(keyword)) {
+		return res.status(404).json({ error: 'Autosuggest fixture not found' });
+	}
+	const mockFile = path.join(__dirname, '..', 'mock-data', 'Autosuggest', collection, language, `${keyword}.json`);
+	return res.sendFile(mockFile);
+};
+
 /**
  * getDictionaryResults - Middleware for getting dictionary results
  * @param {Express.Request} req
@@ -208,6 +219,8 @@ const mockNoResultsAPI = (err) => {
  * @param {Express.Application} app
  */
 const middleware = (app) => {
+	app.use('/api/sitewidesearch/v1/Autosuggest/:collection/:language/:term', getAutosuggestResults);
+
 	app.use(
 		'/api/sitewidesearch/v1/Search/:collection/:language/:term',
 		getSearchResults

@@ -13,6 +13,7 @@
 !.eslintignore
 !.eslintrc.js
 !.prettierrc
+!.prettierignore
 !.pa11yci
 !.flake8
 !.gitattributes
@@ -109,6 +110,9 @@ _UpgradeReport_Files/
 /tools/clang-format/node_modules
 
 # === Rules for test artifacts ===
+/backstop_data/regression_tests/
+/backstop_data/html-report/
+/backstop_data/ci-report/
 /*.tap
 /*.xml
 /node_trace.*.log
