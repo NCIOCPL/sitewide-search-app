@@ -1,0 +1,7 @@
+# Generated Backstop artifacts.
+backstop_data/regression_tests/
+backstop_data/html-report/
+backstop_data/ci-report/
+
+# Preserve the reviewed upstream Google Fonts response verbatim.
+backstop_data/fixtures/google-fonts.css
