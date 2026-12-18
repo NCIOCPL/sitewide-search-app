@@ -119,12 +119,6 @@
 			"url": "https://dceg.cancer.gov/tools/risk-assessment/lcmodels/license",
 			"contentType": "cgvArticle",
 			"description": "Individual Risks of Lung Cancer and Lung Cancer Death Models License Agreement"
-		},
-		{
-			"title": "Binomial Linear Model R Package - National Cancer Institute",
-			"url": "https://dceg.cancer.gov/tools/risk-assessment/blm",
-			"contentType": "cgvArticle",
-			"description": "R package for estimating absolute risk and risk differences from cohort data with a binomial linear or LEXPIT regression model."
 		}
 	],
 	"totalResults": 1652

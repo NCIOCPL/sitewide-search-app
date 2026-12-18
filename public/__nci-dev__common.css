@@ -6419,7 +6419,6 @@ fieldset fieldset .legend {
 
 body {
 	line-height: 1.375em;
-	-webkit-font-smoothing: subpixel-antialiased;
 }
 
 .related-resources h6,
@@ -7835,7 +7834,6 @@ button.nav-search:before {
 	color: #fff;
 	font-family: Noto Sans, Century Gothic, Arial, sans-serif;
 	text-align: center;
-	-webkit-font-smoothing: antialiased;
 }
 
 .site-footer h2 {

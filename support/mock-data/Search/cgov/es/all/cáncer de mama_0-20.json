@@ -1,11 +1,125 @@
 {
-  "results": [
-    {
-      "title": "Mock result",
-      "url": "https://www.cancer.gov/mock",
-      "contentType": "cgvArticle",
-      "description": "Mock description"
-    }
-  ],
-  "totalResults": 1520
+	"results": [
+		{
+			"title": "Mock result",
+			"url": "https://www.cancer.gov/mock",
+			"contentType": "cgvArticle",
+			"description": "Mock description"
+		},
+		{
+			"title": "Cáncer de mama — resultado simulado 2",
+			"url": "https://www.cancer.gov/mock/es/cancer-de-mama/2",
+			"contentType": "cgvArticle",
+			"description": "Resultado sintético para pruebas de regresión visual (2)."
+		},
+		{
+			"title": "Cáncer de mama — resultado simulado 3",
+			"url": "https://www.cancer.gov/mock/es/cancer-de-mama/3",
+			"contentType": "cgvArticle",
+			"description": "Resultado sintético para pruebas de regresión visual (3)."
+		},
+		{
+			"title": "Cáncer de mama — resultado simulado 4",
+			"url": "https://www.cancer.gov/mock/es/cancer-de-mama/4",
+			"contentType": "cgvArticle",
+			"description": "Resultado sintético para pruebas de regresión visual (4)."
+		},
+		{
+			"title": "Cáncer de mama — resultado simulado 5",
+			"url": "https://www.cancer.gov/mock/es/cancer-de-mama/5",
+			"contentType": "cgvArticle",
+			"description": "Resultado sintético para pruebas de regresión visual (5)."
+		},
+		{
+			"title": "Cáncer de mama — resultado simulado 6",
+			"url": "https://www.cancer.gov/mock/es/cancer-de-mama/6",
+			"contentType": "cgvArticle",
+			"description": "Resultado sintético para pruebas de regresión visual (6)."
+		},
+		{
+			"title": "Cáncer de mama — resultado simulado 7",
+			"url": "https://www.cancer.gov/mock/es/cancer-de-mama/7",
+			"contentType": "cgvArticle",
+			"description": "Resultado sintético para pruebas de regresión visual (7)."
+		},
+		{
+			"title": "Cáncer de mama — resultado simulado 8",
+			"url": "https://www.cancer.gov/mock/es/cancer-de-mama/8",
+			"contentType": "cgvArticle",
+			"description": "Resultado sintético para pruebas de regresión visual (8)."
+		},
+		{
+			"title": "Cáncer de mama — resultado simulado 9",
+			"url": "https://www.cancer.gov/mock/es/cancer-de-mama/9",
+			"contentType": "cgvArticle",
+			"description": "Resultado sintético para pruebas de regresión visual (9)."
+		},
+		{
+			"title": "Cáncer de mama — resultado simulado 10",
+			"url": "https://www.cancer.gov/mock/es/cancer-de-mama/10",
+			"contentType": "cgvArticle",
+			"description": "Resultado sintético para pruebas de regresión visual (10)."
+		},
+		{
+			"title": "Cáncer de mama — resultado simulado 11",
+			"url": "https://www.cancer.gov/mock/es/cancer-de-mama/11",
+			"contentType": "cgvArticle",
+			"description": "Resultado sintético para pruebas de regresión visual (11)."
+		},
+		{
+			"title": "Cáncer de mama — resultado simulado 12",
+			"url": "https://www.cancer.gov/mock/es/cancer-de-mama/12",
+			"contentType": "cgvArticle",
+			"description": "Resultado sintético para pruebas de regresión visual (12)."
+		},
+		{
+			"title": "Cáncer de mama — resultado simulado 13",
+			"url": "https://www.cancer.gov/mock/es/cancer-de-mama/13",
+			"contentType": "cgvArticle",
+			"description": "Resultado sintético para pruebas de regresión visual (13)."
+		},
+		{
+			"title": "Cáncer de mama — resultado simulado 14",
+			"url": "https://www.cancer.gov/mock/es/cancer-de-mama/14",
+			"contentType": "cgvArticle",
+			"description": "Resultado sintético para pruebas de regresión visual (14)."
+		},
+		{
+			"title": "Cáncer de mama — resultado simulado 15",
+			"url": "https://www.cancer.gov/mock/es/cancer-de-mama/15",
+			"contentType": "cgvArticle",
+			"description": "Resultado sintético para pruebas de regresión visual (15)."
+		},
+		{
+			"title": "Cáncer de mama — resultado simulado 16",
+			"url": "https://www.cancer.gov/mock/es/cancer-de-mama/16",
+			"contentType": "cgvArticle",
+			"description": "Resultado sintético para pruebas de regresión visual (16)."
+		},
+		{
+			"title": "Cáncer de mama — resultado simulado 17",
+			"url": "https://www.cancer.gov/mock/es/cancer-de-mama/17",
+			"contentType": "cgvArticle",
+			"description": "Resultado sintético para pruebas de regresión visual (17)."
+		},
+		{
+			"title": "Cáncer de mama — resultado simulado 18",
+			"url": "https://www.cancer.gov/mock/es/cancer-de-mama/18",
+			"contentType": "cgvArticle",
+			"description": "Resultado sintético para pruebas de regresión visual (18)."
+		},
+		{
+			"title": "Cáncer de mama — resultado simulado 19",
+			"url": "https://www.cancer.gov/mock/es/cancer-de-mama/19",
+			"contentType": "cgvArticle",
+			"description": "Resultado sintético para pruebas de regresión visual (19)."
+		},
+		{
+			"title": "Cáncer de mama — resultado simulado 20",
+			"url": "https://www.cancer.gov/mock/es/cancer-de-mama/20",
+			"contentType": "cgvArticle",
+			"description": "Resultado sintético para pruebas de regresión visual (20)."
+		}
+	],
+	"totalResults": 1520
 }

@@ -18,5 +18,5 @@ jobs:
       contents: read
       packages: read
       pull-requests: write
-    uses: nciocpl/cgov-react-app-playground/.github/workflows/workflow.yml@workflow/v3
+    uses: nciocpl/react-app-workflows/.github/workflows/workflow.yml@ticket/3-visual-regression-workflow
     secrets: inherit

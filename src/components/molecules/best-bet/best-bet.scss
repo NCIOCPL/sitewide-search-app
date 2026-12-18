@@ -3,7 +3,7 @@
 .best-bet {
 	@include u-bg('info-lighter'); // #D4E7F2
 	@include u-padding(2); // 16px
-
+  background:#000;
 	// Each Best Bets category after the first is separated from the one above it.
 	&__item + &__item {
 		@include u-margin-top(2);
